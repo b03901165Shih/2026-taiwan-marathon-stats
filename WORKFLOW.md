@@ -57,6 +57,8 @@ python extract_excel_result.py --event-id 2025_pocari_run
 
 新竹城市馬拉松使用 `python scrap_irunner.py --event-id 2025_hsinchu_city_marathon`，再以相同 ID 執行轉檔。設定 `irunner_require_rank: true` 時，匯入器會標記正總排名且大會時間有效的列，只有這些列供網站試算。七個個人組別依簡章距離各自匯入，其中半馬設定為 21 公里。全馬、半馬的歲數對照採用 [2025 官方簡章](https://irunner.biji.co/HSINCHUCITY2025?page=4081)。
 
+2026 新竹城市馬拉松沿用相同流程：`python scrap_irunner.py --event-id 2026_hsinchu_city_marathon`，再執行 `python extract_excel_result.py --event-id 2026_hsinchu_city_marathon`。六個個人組別使用官方篩選 ID `42K`、`21K`、`9K`、`9KS`、`4K`、`4KS`，保持 `irunner_require_rank: true`。2026 官方簡章為 [HSINCHUCITY2026，第 5178 頁](https://irunner.biji.co/HSINCHUCITY2026?page=5178)：全馬42.195K、半馬21K、其他9K／4K，男／女A60+、B50–59、C40–49、D30–39、E29以下；按2026減出生年換算，不能沿用舊年出生年。學生組按學籍分類、不推定年齡；半馬與9K的不敘獎組原樣保留，不推定性別。半馬團體加總榜不匯入。Excel 在本機 `excels/2026_新竹城市馬拉松_完整成績.xlsx`，包含完整成績與來源筆數；`index.html` 透過自動產生的清單顯示，不須增加 script。2026-12-13 獨立重讀各組前十筆及來源筆數，來源檢查點存於 `tests/source.test.js`。
+
 ### RaceLog、BraveLog、全統及官方 PDF
 
 各來源都沿用「填設定 → 取得本機 Excel → 轉成網頁資料」，不需要逐場修改程式。安裝 Excel 依賴：`python -m pip install pandas openpyxl`；只有 PDF 來源額外需要 `pypdf`。
@@ -106,7 +108,7 @@ python extract_excel_result.py --catalog-only
 
 核對日期：2026-10-03。完整逐組對照見 `events_config.json` 的 `group_age_ranges`。
 
-本次新增 10 場（包含竹北）的官方來源、逐賽別原始／有效筆數及分齡規則見 [DATA_SOURCES.md](DATA_SOURCES.md)。全站已有 21 場、49 個有效賽別。
+本次新增 10 場（包含竹北）的官方來源、逐賽別原始／有效筆數及分齡規則見 [DATA_SOURCES.md](DATA_SOURCES.md)。全站目前已有 25 場、67 個有效賽別（含後續新增場次）。
 
 | 賽事 | 原始來源 | 注意事項 |
 | --- | --- | --- |

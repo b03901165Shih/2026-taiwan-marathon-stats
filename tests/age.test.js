@@ -21,4 +21,7 @@ assert.equal(A.match([g(60,69),g(71,null)],{min:60,max:null,sex:'男'}).length,0
 assert.equal(A.match([g(36,50)],{min:40,max:49,sex:'男'}).length,0);
 assert.equal(A.match([g(30,39,'女')],{min:30,max:39,sex:'男'}).length,0);
 assert.equal(A.match([g(20,29),g(30,39)],{min:30,max:39,sex:'男'}).length,1);
+assert.equal(A.value(A.describe('男D組',event('2026_hsinchu_city_marathon'),'半程馬拉松組')),'age:男:30:39');
+assert.equal(A.value(A.describe('女A組',event('2026_hsinchu_city_marathon'),'全程馬拉松組')),'age:女:60:plus');
+assert.equal(A.describe('男',event('2026_hsinchu_city_marathon'),'中高學競賽組'),null,'Student status does not imply an age band');
 console.log('Age checks passed: verified mappings, exact bands, complete adjacent unions, unknown and incompatible groups.');

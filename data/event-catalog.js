@@ -2288,5 +2288,112 @@ window.RunEventCatalog = [
       "group_age_ranges": {},
       "group_age_source": ""
     }
+  },
+  {
+    "src": "data/2026_hsinchu_city_marathon_data.js",
+    "requires_ranking_audit": false,
+    "ranking_audit": null,
+    "metadata": {
+      "event_id": "2026_hsinchu_city_marathon",
+      "event_name": "2026 新竹城市馬拉松",
+      "event_date": "2026-12-06",
+      "race_distances_km": {
+        "全程馬拉松組": 42.195,
+        "半程馬拉松組": 21,
+        "健康樂跑組": 9,
+        "中高學競賽組": 9,
+        "休閒組": 4,
+        "中小學競賽組": 4
+      },
+      "source_url": "https://irunner.biji.co/track/1608/results",
+      "notes": "依 iRunner 公開正總排名及有效大會時間收錄 12,258 筆個人成績；正式名次以主辦公告為準。半馬依簡章為21公里，9K與4K一般／學生組分開計算；半馬團體加總成績不納入。全馬／半馬A至E組依2026官方簡章出生年換算，學生組按學籍分類、不推定年齡。",
+      "group_age_ranges": {
+        "全程馬拉松組": {
+          "男A組": [
+            60,
+            null
+          ],
+          "男B組": [
+            50,
+            59
+          ],
+          "男C組": [
+            40,
+            49
+          ],
+          "男D組": [
+            30,
+            39
+          ],
+          "男E組": [
+            0,
+            29
+          ],
+          "女A組": [
+            60,
+            null
+          ],
+          "女B組": [
+            50,
+            59
+          ],
+          "女C組": [
+            40,
+            49
+          ],
+          "女D組": [
+            30,
+            39
+          ],
+          "女E組": [
+            0,
+            29
+          ]
+        },
+        "半程馬拉松組": {
+          "男A組": [
+            60,
+            null
+          ],
+          "男B組": [
+            50,
+            59
+          ],
+          "男C組": [
+            40,
+            49
+          ],
+          "男D組": [
+            30,
+            39
+          ],
+          "男E組": [
+            0,
+            29
+          ],
+          "女A組": [
+            60,
+            null
+          ],
+          "女B組": [
+            50,
+            59
+          ],
+          "女C組": [
+            40,
+            49
+          ],
+          "女D組": [
+            30,
+            39
+          ],
+          "女E組": [
+            0,
+            29
+          ]
+        }
+      },
+      "group_age_source": "https://irunner.biji.co/HSINCHUCITY2026?page=5178"
+    }
   }
 ];
